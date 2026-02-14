@@ -1,0 +1,372 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "CatchDavid",
+            "request": "launch",
+            "mainClass": "CatchDavid",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "strictteacher1",
+            "request": "launch",
+            "mainClass": "strictteacher1",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "palindrome",
+            "request": "launch",
+            "mainClass": "palindrome",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "patterns",
+            "request": "launch",
+            "mainClass": "pattern.patterns",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "boatCompetation",
+            "request": "launch",
+            "mainClass": "boatCompetation",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "bDrinks",
+            "request": "launch",
+            "mainClass": "bDrinks",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "choosingTeams",
+            "request": "launch",
+            "mainClass": "choosingTeams",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "RestorePeaks",
+            "request": "launch",
+            "mainClass": "RestorePeaks",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "easyProblemCodeForces",
+            "request": "launch",
+            "mainClass": "easyProblemCodeForces",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "BeautifulYear",
+            "request": "launch",
+            "mainClass": "BeautifulYear",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "nextRound",
+            "request": "launch",
+            "mainClass": "nextRound",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "divisibilityTest",
+            "request": "launch",
+            "mainClass": "divisibilityTest",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "linkedList",
+            "request": "launch",
+            "mainClass": "linkedList",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "closetpoint",
+            "request": "launch",
+            "mainClass": "closetpoint",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "N_queen",
+            "request": "launch",
+            "mainClass": "N_queen",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "dijkshtra",
+            "request": "launch",
+            "mainClass": "dijkshtra",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "Dijkstra",
+            "request": "launch",
+            "mainClass": "Dijkstra",
+            "projectName": "raju..._9b00767"
+        },
+        {
+            "type": "java",
+            "name": "MCM_chain",
+            "request": "launch",
+            "mainClass": "MCM_chain",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "hamiltonianCycle",
+            "request": "launch",
+            "mainClass": "hamiltonianCycle",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "N_queen",
+            "request": "launch",
+            "mainClass": "N_queen",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "Bfs_AdjacencyList",
+            "request": "launch",
+            "mainClass": "dsa.Bfs_AdjacencyList",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "Dfs_AdjacencyList",
+            "request": "launch",
+            "mainClass": "dsa.Dfs_AdjacencyList",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "MaxSumSubArray",
+            "request": "launch",
+            "mainClass": "dsa.MaxSumSubArray",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "PlusOne",
+            "request": "launch",
+            "mainClass": "dsa.PlusOne",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "matrixChainMultiplication",
+            "request": "launch",
+            "mainClass": "matrixChainMultiplication",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "StringPermutations",
+            "request": "launch",
+            "mainClass": "StringPermutations",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "BinaryCombinations",
+            "request": "launch",
+            "mainClass": "BinaryCombinations",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "StringPermutation",
+            "request": "launch",
+            "mainClass": "StringPermutation",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "minNoOfCoins",
+            "request": "launch",
+            "mainClass": "minNoOfCoins",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "maximumCoinchange",
+            "request": "launch",
+            "mainClass": "maximumCoinchange",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "printLCS",
+            "request": "launch",
+            "mainClass": "printLCS",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "minDifferenceSubset",
+            "request": "launch",
+            "mainClass": "minDifferenceSubset",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "longestCommonSubstring",
+            "request": "launch",
+            "mainClass": "longestCommonSubstring",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "equalsum_partision",
+            "request": "launch",
+            "mainClass": "equalsum_partision",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "subset_sum",
+            "request": "launch",
+            "mainClass": "subset_sum",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "subsetsum",
+            "request": "launch",
+            "mainClass": "subsetsum",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "knapsack",
+            "request": "launch",
+            "mainClass": "knapsack",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "second_largest",
+            "request": "launch",
+            "mainClass": "dsa.second_largest",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "removeDuplicate",
+            "request": "launch",
+            "mainClass": "dsa.removeDuplicate",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "binary_decimal",
+            "request": "launch",
+            "mainClass": "dsa.binary_decimal",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "closest_pair",
+            "request": "launch",
+            "mainClass": "closest_pair",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "near_point",
+            "request": "launch",
+            "mainClass": "near_point",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "insertion_sort",
+            "request": "launch",
+            "mainClass": "insertion_sort",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "selection_sort",
+            "request": "launch",
+            "mainClass": "selection_sort",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "cp_divide_conquer",
+            "request": "launch",
+            "mainClass": "cp_divide_conquer",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "quicksort_prac",
+            "request": "launch",
+            "mainClass": "quicksort_prac",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "frog_jump",
+            "request": "launch",
+            "mainClass": "recursion.frog_jump",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "recursion_problems",
+            "request": "launch",
+            "mainClass": "recursion.recursion_problems",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "recursion_name",
+            "request": "launch",
+            "mainClass": "recursion.recursion_name",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "fibanocci",
+            "request": "launch",
+            "mainClass": "fibanocci",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "climbing_starirs",
+            "request": "launch",
+            "mainClass": "climbing_starirs",
+            "projectName": "raju..._5161e0fe"
+        },
+        {
+            "type": "java",
+            "name": "convexhull",
+            "request": "launch",
+            "mainClass": "convexhull",
+            "projectName": "raju..._5161e0fe"
+        }
+    ]
+}
